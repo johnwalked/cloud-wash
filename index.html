@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cloud Wash — Premium online laundry service in Addis Ababa. Fresh clothes, free delivery, hassle-free cleaning. Pay securely with Chapa.">
+  <meta name="keywords" content="laundry, Addis Ababa, dry cleaning, wash and fold, free delivery, Chapa, online laundry Ethiopia">
+  <title>Cloud Wash | Premium Laundry Service in Addis Ababa</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫧</text></svg>">
+</head>
+<body>
+
+  <!-- ========== 3D BUBBLE CANVAS ========== -->
+  <canvas id="bubbleCanvas"></canvas>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <div class="logo-icon">🫧</div>
+        <span>CloudWash</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Reviews</a>
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle Dark Mode">🌙</button>
+        <a href="#order" class="btn btn-primary nav-cta">Order Now</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <video autoplay loop muted playsinline class="hero-bg-video">
+      <!-- High quality free laundry stock video -->
+      <source src="https://cdn.coverr.co/videos/coverr-clean-laundry-and-clothes-5282/1080p.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="hero-overlay"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge reveal">
+          🚚 Free Delivery Across Addis Ababa
+        </div>
+        <h1 class="hero-title reveal">
+          Fresh Clothes,<br>
+          <span class="gradient-text">Zero Hassle.</span>
+        </h1>
+        <p class="hero-subtitle reveal">
+          Addis Ababa's premium laundry service at your doorstep. We pick up, expertly clean, and deliver your clothes — all with free delivery. Pay effortlessly with Chapa.
+        </p>
+        <div class="hero-buttons reveal">
+          <a href="#order" class="btn btn-primary btn-lg">
+            Schedule Pickup 🚀
+          </a>
+          <a href="#how-it-works" class="btn btn-secondary btn-lg">
+            How It Works
+          </a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat-item">
+            <div class="stat-number">5K+</div>
+            <div class="stat-label">Happy Customers</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">24hr</div>
+            <div class="stat-label">Turnaround</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">4.9★</div>
+            <div class="stat-label">Rating</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="section" id="services">
+    <div class="container text-center">
+      <span class="section-label reveal">✨ Our Services</span>
+      <h2 class="section-title reveal">Everything Your <span class="gradient-text">Wardrobe Needs</span></h2>
+      <p class="section-subtitle mx-auto reveal">From everyday wear to delicate fabrics, we handle it all with professional care and eco-friendly products.</p>
+
+      <div class="services-grid">
+        <div class="glass-card service-card reveal">
+          <div class="service-icon">👕</div>
+          <h3>Wash & Fold</h3>
+          <p>Expert washing and folding of your everyday clothes with premium detergents and fabric softeners.</p>
+        </div>
+        <div class="glass-card service-card reveal">
+          <div class="service-icon">🧥</div>
+          <h3>Dry Cleaning</h3>
+          <p>Professional dry cleaning for suits, dresses, and delicate fabrics that need special attention.</p>
+        </div>
+        <div class="glass-card service-card reveal">
+          <div class="service-icon">👔</div>
+          <h3>Ironing & Pressing</h3>
+          <p>Crisp, wrinkle-free results with professional steam pressing for that polished look.</p>
+        </div>
+        <div class="glass-card service-card reveal">
+          <div class="service-icon">🧹</div>
+          <h3>Stain Removal</h3>
+          <p>Specialized treatment for tough stains using advanced, fabric-safe solutions.</p>
+        </div>
+        <div class="glass-card service-card reveal">
+          <div class="service-icon">🛏️</div>
+          <h3>Bedding & Curtains</h3>
+          <p>Deep cleaning for comforters, sheets, blankets, and curtains of all sizes.</p>
+        </div>
+        <div class="glass-card service-card reveal">
+          <div class="service-icon">⚡</div>
+          <h3>Express Service</h3>
+          <p>Need it fast? Same-day and next-day service available for urgent requests.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section class="section" id="how-it-works" style="position: relative; overflow: hidden;">
+    <div class="section-bg-image" style="background-image: url('assets/laundry_section_bg.png')"></div>
+    <div class="section-overlay"></div>
+    
+    <div class="container text-center relative pointer-events-none">
+      <span class="section-label reveal pointer-events-auto">🔄 How It Works</span>
+      <h2 class="section-title reveal pointer-events-auto">Clean Clothes in <span class="gradient-text">3 Easy Steps</span></h2>
+      <p class="section-subtitle mx-auto reveal pointer-events-auto">We've made laundry as simple as possible. Just book, relax, and enjoy fresh clothes delivered to your door.</p>
+
+      <div class="steps-grid pointer-events-auto">
+        <div class="glass-card step-card reveal">
+          <div class="step-number">1</div>
+          <div class="step-icon">📱</div>
+          <h3>Schedule Pickup</h3>
+          <p>Choose your service, pick a date and time, and we'll be at your door in Addis Ababa.</p>
+        </div>
+        <div class="glass-card step-card reveal">
+          <div class="step-number">2</div>
+          <div class="step-icon">✨</div>
+          <h3>We Clean</h3>
+          <p>Our experts treat your clothes with care using eco-friendly products and professional equipment.</p>
+        </div>
+        <div class="glass-card step-card reveal">
+          <div class="step-number">3</div>
+          <div class="step-icon">🚚</div>
+          <h3>Free Delivery</h3>
+          <p>Your fresh, clean clothes are delivered right back to your doorstep — completely free!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICING ========== -->
+  <section class="section" id="pricing">
+    <div class="container text-center">
+      <span class="section-label reveal">💎 Pricing</span>
+      <h2 class="section-title reveal">Simple, <span class="gradient-text">Transparent Pricing</span></h2>
+      <p class="section-subtitle mx-auto reveal">No hidden fees. Choose a plan that works for you. All plans include free pickup and delivery.</p>
+
+      <div class="pricing-grid">
+        <!-- Basic -->
+        <div class="glass-card pricing-card reveal">
+          <div class="pricing-tier">Basic</div>
+          <div class="pricing-amount">
+            <span class="currency">ETB </span>350
+            <span class="period">/load</span>
+          </div>
+          <p class="pricing-desc">Perfect for individuals and small loads</p>
+          <ul class="pricing-features">
+            <li>Up to 5kg wash & fold</li>
+            <li>Standard detergent</li>
+            <li>48-hour turnaround</li>
+            <li>Free pickup & delivery</li>
+            <li>Satisfaction guarantee</li>
+          </ul>
+          <a href="#order" class="btn btn-secondary" style="width:100%">Get Started</a>
+        </div>
+        <!-- Premium -->
+        <div class="glass-card pricing-card featured reveal">
+          <div class="pricing-tier">Premium</div>
+          <div class="pricing-amount">
+            <span class="currency">ETB </span>650
+            <span class="period">/load</span>
+          </div>
+          <p class="pricing-desc">Best value for families and regular users</p>
+          <ul class="pricing-features">
+            <li>Up to 10kg wash & fold</li>
+            <li>Premium eco-friendly products</li>
+            <li>24-hour turnaround</li>
+            <li>Free pickup & delivery</li>
+            <li>Ironing included</li>
+            <li>Stain treatment included</li>
+          </ul>
+          <a href="#order" class="btn btn-primary" style="width:100%">Get Started</a>
+        </div>
+        <!-- Business -->
+        <div class="glass-card pricing-card reveal">
+          <div class="pricing-tier">Business</div>
+          <div class="pricing-amount">
+            <span class="currency">ETB </span>1,200
+            <span class="period">/load</span>
+          </div>
+          <p class="pricing-desc">For hotels, restaurants, and businesses</p>
+          <ul class="pricing-features">
+            <li>Up to 25kg wash & fold</li>
+            <li>Commercial-grade cleaning</li>
+            <li>Same-day express option</li>
+            <li>Free pickup & delivery</li>
+            <li>Dedicated account manager</li>
+            <li>Monthly invoicing</li>
+          </ul>
+          <a href="#order" class="btn btn-secondary" style="width:100%">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CUSTOM ORDER SECTION ========== -->
+  <section class="section" id="clothing-catalog">
+    <div class="container text-center">
+      <span class="section-label reveal">👕 Custom Order</span>
+      <h2 class="section-title reveal">Select Your <span class="gradient-text">Clothes</span></h2>
+      <p class="section-subtitle mx-auto reveal">Choose individual items to build your custom laundry order.</p>
+
+      <div class="clothing-grid" id="clothingGrid">
+        <div class="glass-card clothing-card reveal">
+          <img src="assets/clothes/tshirt.png" alt="T-Shirt" class="clothing-img interaction-lift">
+          <h3>T-Shirt</h3>
+          <p class="clothing-price">ETB 30 / item</p>
+          <div class="quantity-controls">
+            <button type="button" class="btn-qty" onclick="updateQty('tshirt', -1)">-</button>
+            <span id="qty-tshirt">0</span>
+            <button type="button" class="btn-qty" onclick="updateQty('tshirt', 1)">+</button>
+          </div>
+        </div>
+        <div class="glass-card clothing-card reveal">
+          <img src="assets/clothes/trousers.png" alt="Trousers" class="clothing-img interaction-lift">
+          <h3>Trousers</h3>
+          <p class="clothing-price">ETB 50 / item</p>
+          <div class="quantity-controls">
+            <button type="button" class="btn-qty" onclick="updateQty('trousers', -1)">-</button>
+            <span id="qty-trousers">0</span>
+            <button type="button" class="btn-qty" onclick="updateQty('trousers', 1)">+</button>
+          </div>
+        </div>
+        <div class="glass-card clothing-card reveal">
+          <img src="assets/clothes/dress.png" alt="Dress" class="clothing-img interaction-lift">
+          <h3>Dress</h3>
+          <p class="clothing-price">ETB 80 / item</p>
+          <div class="quantity-controls">
+            <button type="button" class="btn-qty" onclick="updateQty('dress', -1)">-</button>
+            <span id="qty-dress">0</span>
+            <button type="button" class="btn-qty" onclick="updateQty('dress', 1)">+</button>
+          </div>
+        </div>
+        <div class="glass-card clothing-card reveal">
+          <div class="clothing-emoji-img interaction-lift">🧥</div>
+          <h3>Jacket/Coat</h3>
+          <p class="clothing-price">ETB 120 / item</p>
+          <div class="quantity-controls">
+            <button type="button" class="btn-qty" onclick="updateQty('jacket', -1)">-</button>
+            <span id="qty-jacket">0</span>
+            <button type="button" class="btn-qty" onclick="updateQty('jacket', 1)">+</button>
+          </div>
+        </div>
+        <div class="glass-card clothing-card reveal">
+          <div class="clothing-emoji-img interaction-lift">👔</div>
+          <h3>Suit</h3>
+          <p class="clothing-price">ETB 200 / item</p>
+          <div class="quantity-controls">
+            <button type="button" class="btn-qty" onclick="updateQty('suit', -1)">-</button>
+            <span id="qty-suit">0</span>
+            <button type="button" class="btn-qty" onclick="updateQty('suit', 1)">+</button>
+          </div>
+        </div>
+        <div class="glass-card clothing-card reveal">
+          <div class="clothing-emoji-img interaction-lift">🛏️</div>
+          <h3>Blanket</h3>
+          <p class="clothing-price">ETB 150 / item</p>
+          <div class="quantity-controls">
+            <button type="button" class="btn-qty" onclick="updateQty('blanket', -1)">-</button>
+            <span id="qty-blanket">0</span>
+            <button type="button" class="btn-qty" onclick="updateQty('blanket', 1)">+</button>
+          </div>
+        </div>
+        <div class="glass-card clothing-card reveal">
+          <img src="assets/clothes/carpet.png" alt="Carpet" class="clothing-img interaction-lift">
+          <h3>Carpet/Rug</h3>
+          <p class="clothing-price">ETB 300 / item</p>
+          <div class="quantity-controls">
+            <button type="button" class="btn-qty" onclick="updateQty('carpet', -1)">-</button>
+            <span id="qty-carpet">0</span>
+            <button type="button" class="btn-qty" onclick="updateQty('carpet', 1)">+</button>
+          </div>
+        </div>
+        <div class="glass-card clothing-card reveal">
+          <img src="assets/clothes/shoes.png" alt="Shoes" class="clothing-img interaction-lift">
+          <h3>Shoes</h3>
+          <p class="clothing-price">ETB 100 / pair</p>
+          <div class="quantity-controls">
+            <button type="button" class="btn-qty" onclick="updateQty('shoes', -1)">-</button>
+            <span id="qty-shoes">0</span>
+            <button type="button" class="btn-qty" onclick="updateQty('shoes', 1)">+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ORDER CHECKOUT SECTION ========== -->
+  <section class="section relative" id="order">
+    <div class="container relative z-10">
+      <div class="order-wrapper">
+        <div class="order-info reveal-left">
+          <span class="section-label">📦 Checkout</span>
+          <h2>Schedule a <span class="gradient-text">Pickup Today</span></h2>
+          <p style="color:var(--clr-text-secondary);margin-top:var(--sp-sm);line-height:1.7;">
+            Fill in the form, choose your service, and pay securely with Chapa. We'll handle the rest — pickup, cleaning, and free delivery right to your door in Addis Ababa.
+          </p>
+          <div class="order-perks">
+            <div class="perk-item">
+              <div class="perk-icon">🚚</div>
+              <div>
+                <h4>Free Pickup & Delivery</h4>
+                <p>We come to you, anywhere in Addis Ababa</p>
+              </div>
+            </div>
+            <div class="perk-item">
+              <div class="perk-icon">🔒</div>
+              <div>
+                <h4>Secure Payment</h4>
+                <p>Pay safely with Chapa — Telebirr, CBE Birr, M-Pesa</p>
+              </div>
+            </div>
+            <div class="perk-item">
+              <div class="perk-icon">⏱️</div>
+              <div>
+                <h4>Fast Turnaround</h4>
+                <p>Get your clothes back within 24-48 hours</p>
+              </div>
+            </div>
+            <div class="perk-item">
+              <div class="perk-icon">🌿</div>
+              <div>
+                <h4>Eco-Friendly</h4>
+                <p>We use gentle, environmentally friendly products</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card order-form-card reveal-right">
+          <form id="orderForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Abebe" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Kebede" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+251 9XX XXX XXX" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="address">Delivery Address *</label>
+              <input type="text" id="address" name="address" placeholder="e.g. Bole Road, near Edna Mall" required>
+            </div>
+            <div class="form-row cart-row">
+              <div class="form-group" style="flex: 2;">
+                <label>Your Cart Summary *</label>
+                <div id="cartSummary" class="cart-summary-box">
+                  <div class="empty-cart-msg" id="emptyCartMsg">Your cart is empty. Select clothes above or a package below.</div>
+                  <div id="cartItemsList"></div>
+                  <div class="cart-subtotal" id="cartSubtotal" style="display:none;">
+                    <span>Custom Items Total:</span>
+                    <span id="cartSubtotalAmount">ETB 0</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="servicePackage">Quick Package (Optional)</label>
+                <select id="servicePackage" name="servicePackage">
+                  <option value="">No Package (Custom Items Only)</option>
+                  <option value="basic">Basic — Wash & Fold (ETB 350)</option>
+                  <option value="premium">Premium — Full Service (ETB 650)</option>
+                  <option value="business">Business — Bulk Clean (ETB 1,200)</option>
+                  <option value="dry-cleaning">Dry Cleaning Pkg (ETB 500)</option>
+                  <option value="ironing">Ironing Only Pkg (ETB 200)</option>
+                  <option value="express">Express — Same Day Pkg (ETB 800)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="pickupDate">Pickup Date *</label>
+                <input type="date" id="pickupDate" name="pickupDate" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="pickupTime">Preferred Pickup Time *</label>
+              <select id="pickupTime" name="pickupTime" required>
+                <option value="">Select time slot</option>
+                <option value="morning">Morning (8:00 AM - 11:00 AM)</option>
+                <option value="afternoon">Afternoon (12:00 PM - 3:00 PM)</option>
+                <option value="evening">Evening (4:00 PM - 7:00 PM)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="instructions">Special Instructions</label>
+              <textarea id="instructions" name="instructions" placeholder="Any special care instructions, stain locations, or preferences..."></textarea>
+            </div>
+
+            <div class="order-total" id="orderTotal" style="display:none;">
+              <span class="label">Total Amount</span>
+              <span class="amount" id="totalAmount">ETB 0</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary pay-btn" id="payBtn">
+              <span class="pay-icon">🔒</span>
+              Pay with Chapa
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DELIVERY BANNER ========== -->
+  <section class="delivery-banner">
+    <div class="container relative z-10">
+      <h2 class="reveal">🚚 FREE Delivery Across All of Addis Ababa!</h2>
+      <p class="reveal">No minimum order. No delivery fees. Just fresh, clean clothes at your door.</p>
+      <a href="#order" class="btn btn-lg reveal">Order Now — It's Free to Deliver</a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container relative z-10">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <div class="logo-icon">🫧</div>
+            <span>CloudWash</span>
+          </a>
+          <p>Addis Ababa's most trusted online laundry service. Quality cleaning with free delivery, powered by Chapa payments.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="Telegram">✈️</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Services</h4>
+          <a href="#services">Wash & Fold</a>
+          <a href="#services">Dry Cleaning</a>
+          <a href="#services">Ironing</a>
+          <a href="#services">Stain Removal</a>
+        </div>
+        <div class="footer-column">
+          <h4>Company</h4>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#testimonials">Reviews</a>
+          <a href="#">About Us</a>
+        </div>
+        <div class="footer-column">
+          <h4>Contact</h4>
+          <a href="tel:+251911223344">📞 +251 911 223 344</a>
+          <a href="mailto:info@cloudwash.et">📧 info@cloudwash.et</a>
+          <a href="#">📍 Bole, Addis Ababa</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 CloudWash. All rights reserved.</span>
+        <span>Made with 💚 in Addis Ababa</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Scripts -->
+  <script src="js/app.js"></script>
+  <script src="https://js.chapa.co/v1/inline.js"></script>
+  <script src="js/chapa.js"></script>
+
+</body>
+</html>
